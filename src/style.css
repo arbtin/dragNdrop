@@ -1,0 +1,16 @@
+@property --a {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+.card {
+    border: 4px solid transparent;
+    background:
+    linear-gradient(#111119,#111119)
+    padding-box,
+    conic-gradient(from var(--a), #cccc7a, #cccc5f, #999999) border-box;
+    animation: spin 3s linear infinite;
+}
+@keyframes spin {
+    to {--a: 360deg;}
+}

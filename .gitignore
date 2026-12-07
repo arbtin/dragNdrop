@@ -41,6 +41,12 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Mac
+.DS_STORE
+
+# Idea
+.idea/
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
